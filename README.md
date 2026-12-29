@@ -1,9 +1,9 @@
 <p>
 <a href="https://xhunn.dev">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="public/readme/hero-light-v3.webp">
-    <source media="(prefers-color-scheme: dark)" srcset="public/readme/hero-dark-v3.webp">
-    <img src="public/readme/hero-dark-v3.webp" width="100%" alt="Xhunn Raymundo. I create great brands and products. VERSEVA Design v3.4.">
+    <source media="(prefers-color-scheme: light)" srcset="public/readme/hero-light-v4.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="public/readme/hero-dark-v4.webp">
+    <img src="public/readme/hero-dark-v4.webp" width="100%" alt="Xhunn Raymundo. I create great brands and products. VERSEVA Design.">
   </picture>
 </a>
 </p>
@@ -11,9 +11,9 @@
 <p>
 <a href="https://design.verseva.com">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="public/readme/verseva-light-v3.webp">
-    <source media="(prefers-color-scheme: dark)" srcset="public/readme/verseva-dark-v3.webp">
-    <img src="public/readme/verseva-dark-v3.webp" width="100%" alt="VERSEVA Design 3.4. One source, every surface. Spatial Glass across 5 themes, 205 tokens, 4 platforms, and 6 gates.">
+    <source media="(prefers-color-scheme: light)" srcset="public/readme/verseva-light-v4.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="public/readme/verseva-dark-v4.webp">
+    <img src="public/readme/verseva-dark-v4.webp" width="100%" alt="VERSEVA Design 3.4 Spatial Glass and Data Visualization showcase.">
   </picture>
 </a>
 </p>
